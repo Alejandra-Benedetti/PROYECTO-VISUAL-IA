@@ -1,0 +1,12 @@
+# Archivos ZIP (demasiado grandes para GitHub)
+*.zip
+
+# Entorno virtual Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Archivos temporales
+*.log

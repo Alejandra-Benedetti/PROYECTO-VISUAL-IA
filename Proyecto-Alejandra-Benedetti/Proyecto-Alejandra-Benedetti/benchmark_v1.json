@@ -1,0 +1,2263 @@
+{
+  "summary": {
+    "n_imagenes": 20,
+    "n_procesadas": 20,
+    "n_errores": 0,
+    "mae": 10.65,
+    "rmse": 19.2,
+    "mape": 95.16,
+    "within_3": 30.0,
+    "within_5": 55.0,
+    "within_10": 70.0,
+    "tiempo_total_s": 619.5,
+    "tiempo_por_imagen_s": 30.98
+  },
+  "resultados": [
+    {
+      "imagen": "0000.jpg",
+      "gt": 1,
+      "pred": 12,
+      "pred_unidades": 23,
+      "pred_unicos": 12,
+      "error_abs": 11,
+      "pct_error": 1100.0,
+      "backend": "gemini",
+      "tiempo": 16.88,
+      "productos": [
+        {
+          "nombre": "SKYY Vodka 750 ML",
+          "cantidad": 2,
+          "precio": 0.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "SKYY Infusions Citrus 750 ML",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "SKYY Infusions Sun-Ripened Watermelon 750 ML",
+          "cantidad": 1,
+          "precio": 13.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "SKYY Infusions Honeycrisp Apple 750 ML",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "SKYY Infusions Pineapple 750 ML",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "SKYY Infusions Raspberry 750 ML",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "SKYY Infusions Georgia Peach 750 ML",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Seagram's Extra Smooth Vodka 750 ML",
+          "cantidad": 6,
+          "precio": 0.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Seagram's Pineapple 750 ML",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Seagram's Sweet Tea 750 ML",
+          "cantidad": 3,
+          "precio": 0.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "UV Cherry 750 ML",
+          "cantidad": 2,
+          "precio": 0.99,
+          "estante": "inf"
+        },
+        {
+          "nombre": "UV Blue Vodka 750 ML",
+          "cantidad": 3,
+          "precio": 0.0,
+          "estante": "inf"
+        }
+      ]
+    },
+    {
+      "imagen": "0001.jpg",
+      "gt": 21,
+      "pred": 5,
+      "pred_unidades": 7,
+      "pred_unicos": 5,
+      "error_abs": 16,
+      "pct_error": 76.19,
+      "backend": "gemini",
+      "tiempo": 34.25,
+      "productos": [
+        {
+          "nombre": "COPERNICUS Vodka",
+          "cantidad": 2,
+          "precio": 27.69,
+          "estante": "sup"
+        },
+        {
+          "nombre": "OGINSKI Vodka",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "OGINSKI Vodka Frosted",
+          "cantidad": 2,
+          "precio": 25.79,
+          "estante": "sup"
+        },
+        {
+          "nombre": "STOCK Prestige Vodka",
+          "cantidad": 1,
+          "precio": 32.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "SASKA Czysta Vodka",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "sup"
+        }
+      ]
+    },
+    {
+      "imagen": "0002.jpg",
+      "gt": 32,
+      "pred": 29,
+      "pred_unidades": 53,
+      "pred_unicos": 29,
+      "error_abs": 3,
+      "pct_error": 9.38,
+      "backend": "gemini",
+      "tiempo": 22.02,
+      "productos": [
+        {
+          "nombre": "Jameson Irish Whiskey",
+          "cantidad": 1,
+          "precio": 11.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "1920 Brandy",
+          "cantidad": 2,
+          "precio": 10.79,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Constantino Brandy",
+          "cantidad": 2,
+          "precio": 9.48,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Moskovskaya Vodka",
+          "cantidad": 2,
+          "precio": 13.68,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Zubrowka Bison Grass Vodka",
+          "cantidad": 2,
+          "precio": 8.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Eristoff Vodka",
+          "cantidad": 1,
+          "precio": 9.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Eristoff Black",
+          "cantidad": 3,
+          "precio": 9.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Smirnoff Red Label Vodka",
+          "cantidad": 2,
+          "precio": 10.98,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Baileys Original Irish Cream",
+          "cantidad": 2,
+          "precio": 15.29,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Madeirense Vinho Madeira",
+          "cantidad": 2,
+          "precio": 4.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Famous Grouse Blended Scotch Whisky",
+          "cantidad": 1,
+          "precio": 18.89,
+          "estante": "med"
+        },
+        {
+          "nombre": "Famous Rose",
+          "cantidad": 1,
+          "precio": 10.79,
+          "estante": "med"
+        },
+        {
+          "nombre": "Grant's Blended Scotch Whisky",
+          "cantidad": 2,
+          "precio": 14.49,
+          "estante": "med"
+        },
+        {
+          "nombre": "Bacardi Carta Blanca",
+          "cantidad": 2,
+          "precio": 15.48,
+          "estante": "med"
+        },
+        {
+          "nombre": "Bacardi Carta Oro",
+          "cantidad": 1,
+          "precio": 16.1,
+          "estante": "med"
+        },
+        {
+          "nombre": "Club 33",
+          "cantidad": 2,
+          "precio": 13.68,
+          "estante": "med"
+        },
+        {
+          "nombre": "Captain Morgan Original Spiced Gold",
+          "cantidad": 1,
+          "precio": 13.48,
+          "estante": "med"
+        },
+        {
+          "nombre": "Rodanov Vodka",
+          "cantidad": 3,
+          "precio": 6.49,
+          "estante": "med"
+        },
+        {
+          "nombre": "Rodanov Black",
+          "cantidad": 2,
+          "precio": 5.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "Beirão Licor",
+          "cantidad": 3,
+          "precio": 10.68,
+          "estante": "med"
+        },
+        {
+          "nombre": "Quinas Licor",
+          "cantidad": 2,
+          "precio": 5.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "Golden Loch Scotch Whisky",
+          "cantidad": 4,
+          "precio": 13.99,
+          "estante": "inf"
+        },
+        {
+          "nombre": "51 Cachaça",
+          "cantidad": 1,
+          "precio": 7.99,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Martini Bianco",
+          "cantidad": 2,
+          "precio": 8.48,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Martini Rosso",
+          "cantidad": 1,
+          "precio": 8.48,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Martini Extra Dry",
+          "cantidad": 1,
+          "precio": 8.48,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Albergária Ginja",
+          "cantidad": 2,
+          "precio": 6.99,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Ginja",
+          "cantidad": 2,
+          "precio": 3.99,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Velho Barreiro Cachaça",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "inf"
+        }
+      ]
+    },
+    {
+      "imagen": "0003.jpg",
+      "gt": 21,
+      "pred": 11,
+      "pred_unidades": 94,
+      "pred_unicos": 11,
+      "error_abs": 10,
+      "pct_error": 47.62,
+      "backend": "gemini",
+      "tiempo": 26.08,
+      "productos": [
+        {
+          "nombre": "HUSARIA VODKA",
+          "cantidad": 7,
+          "precio": 46.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "ŻOŁĄDKOWA GORZKA CZYSTA de LUXE",
+          "cantidad": 21,
+          "precio": 31.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Bocian VODKA",
+          "cantidad": 10,
+          "precio": 0.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Krupnik VODKA",
+          "cantidad": 21,
+          "precio": 27.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "ŻUBRÓWKA BIAŁA",
+          "cantidad": 10,
+          "precio": 27.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "PALACE VODKA Hombre Traje Azul",
+          "cantidad": 6,
+          "precio": 34.89,
+          "estante": "med"
+        },
+        {
+          "nombre": "PALACE VODKA Hombre Traje Marrón",
+          "cantidad": 6,
+          "precio": 24.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "BIAŁA DAMA VODKA",
+          "cantidad": 2,
+          "precio": 22.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "LUKSUSOWA VODKA",
+          "cantidad": 7,
+          "precio": 29.89,
+          "estante": "med"
+        },
+        {
+          "nombre": "ŻYTNIA VODKA",
+          "cantidad": 3,
+          "precio": 19.99,
+          "estante": "inf"
+        },
+        {
+          "nombre": "LUKSUSOWA ŻURAWINA",
+          "cantidad": 1,
+          "precio": 29.99,
+          "estante": "inf"
+        }
+      ]
+    },
+    {
+      "imagen": "0004.jpg",
+      "gt": 10,
+      "pred": 5,
+      "pred_unidades": 58,
+      "pred_unicos": 5,
+      "error_abs": 5,
+      "pct_error": 50.0,
+      "backend": "gemini",
+      "tiempo": 28.22,
+      "productos": [
+        {
+          "nombre": "ZUBROWKA BIALA WODKA",
+          "cantidad": 30,
+          "precio": 39.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "ZUBROWKA CZARNA WODKA",
+          "cantidad": 4,
+          "precio": 36.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "SOBIESKI VODKA",
+          "cantidad": 1,
+          "precio": 27.99,
+          "estante": "inf"
+        },
+        {
+          "nombre": "SOPLICA SPIRYTUS",
+          "cantidad": 1,
+          "precio": 24.99,
+          "estante": "inf"
+        },
+        {
+          "nombre": "SOPLICA WODKA",
+          "cantidad": 22,
+          "precio": 31.99,
+          "estante": "inf"
+        }
+      ]
+    },
+    {
+      "imagen": "0005.jpg",
+      "gt": 28,
+      "pred": 24,
+      "pred_unidades": 49,
+      "pred_unicos": 24,
+      "error_abs": 4,
+      "pct_error": 14.29,
+      "backend": "gemini",
+      "tiempo": 21.5,
+      "productos": [
+        {
+          "nombre": "35 Licor de Melão 50cl",
+          "cantidad": 3,
+          "precio": 12.95,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Doces Tradicionais Creme de Amêndoa Amarga 50cl",
+          "cantidad": 1,
+          "precio": 12.65,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Doces Tradicionais Creme de Chocolate 50cl",
+          "cantidad": 1,
+          "precio": 12.65,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Doces Tradicionais Creme de Leite 50cl",
+          "cantidad": 1,
+          "precio": 12.65,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Portugal Ginja 20cl",
+          "cantidad": 1,
+          "precio": 4.75,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Sabores de Portugal Ginja 20cl",
+          "cantidad": 1,
+          "precio": 8.95,
+          "estante": "sup"
+        },
+        {
+          "nombre": "CAL Limoncello Liguria Limoncello Extra 50cl",
+          "cantidad": 2,
+          "precio": 12.75,
+          "estante": "sup"
+        },
+        {
+          "nombre": "PERRAULT DABOT Creme de Cassis 50cl",
+          "cantidad": 2,
+          "precio": 5.15,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Barrancos Licor Serrano 50cl",
+          "cantidad": 4,
+          "precio": 10.15,
+          "estante": "sup"
+        },
+        {
+          "nombre": "ALBERO Ginja 50cl",
+          "cantidad": 1,
+          "precio": 6.95,
+          "estante": "med"
+        },
+        {
+          "nombre": "O LICOR Licor de Portugal 50cl",
+          "cantidad": 2,
+          "precio": 7.95,
+          "estante": "med"
+        },
+        {
+          "nombre": "JOÃO Licor de Portugal 50cl",
+          "cantidad": 2,
+          "precio": 7.95,
+          "estante": "med"
+        },
+        {
+          "nombre": "PIRANGO Aguardente de Medronho 50cl",
+          "cantidad": 2,
+          "precio": 10.55,
+          "estante": "med"
+        },
+        {
+          "nombre": "Castanha Aguardente de Medronho 50cl",
+          "cantidad": 2,
+          "precio": 10.55,
+          "estante": "med"
+        },
+        {
+          "nombre": "GOLD STRIKE Licor Canela 50cl",
+          "cantidad": 2,
+          "precio": 11.15,
+          "estante": "med"
+        },
+        {
+          "nombre": "ONOFF Irish Cream 50cl",
+          "cantidad": 2,
+          "precio": 8.15,
+          "estante": "med"
+        },
+        {
+          "nombre": "BAILEYS Original Irish Cream 50cl",
+          "cantidad": 3,
+          "precio": 15.25,
+          "estante": "med"
+        },
+        {
+          "nombre": "Bote blanco sin etiqueta",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "ALGARVIA Aguardente de Medronho 50cl",
+          "cantidad": 4,
+          "precio": 14.45,
+          "estante": "inf"
+        },
+        {
+          "nombre": "LICOR CAFÉ Licor de Café 50cl",
+          "cantidad": 3,
+          "precio": 6.65,
+          "estante": "inf"
+        },
+        {
+          "nombre": "CAROLINA Licor de Amêndoa Amarga 50cl",
+          "cantidad": 3,
+          "precio": 12.95,
+          "estante": "inf"
+        },
+        {
+          "nombre": "BEIRÃO Licor Beirão 50cl",
+          "cantidad": 3,
+          "precio": 10.45,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Medalha Licor de Mel 50cl",
+          "cantidad": 2,
+          "precio": 7.95,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Licor de Merda Licor de Merda 50cl",
+          "cantidad": 1,
+          "precio": 12.95,
+          "estante": "inf"
+        }
+      ]
+    },
+    {
+      "imagen": "0006.jpg",
+      "gt": 10,
+      "pred": 22,
+      "pred_unidades": 31,
+      "pred_unicos": 22,
+      "error_abs": 12,
+      "pct_error": 120.0,
+      "backend": "gemini",
+      "tiempo": 18.36,
+      "productos": [
+        {
+          "nombre": "Avion Tequila Silver 750ml",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Altos Tequila Blanco 750ml",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Azunia Tequila Reposado Organic 750ml",
+          "cantidad": 2,
+          "precio": 0.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Azunia Tequila Blanco Organic 750ml",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Milagro Tequila Reposado 750ml",
+          "cantidad": 1,
+          "precio": 29.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Milagro Tequila Silver 750ml",
+          "cantidad": 1,
+          "precio": 27.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Milagro Tequila Anejo 750ml",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Jack Daniel's Gentleman Jack Tennessee Whiskey 750ml",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "1800 Anejo Tequila 750ml",
+          "cantidad": 1,
+          "precio": 49.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "Centenario Tequila Anejo 750ml",
+          "cantidad": 3,
+          "precio": 0.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Centenario Tequila Reposado 750ml",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Cazadores Tequila Blanco 750ml",
+          "cantidad": 2,
+          "precio": 24.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "Cazadores Tequila Reposado 750ml",
+          "cantidad": 2,
+          "precio": 25.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "Cazadores Tequila Reposado 1.75L",
+          "cantidad": 1,
+          "precio": 59.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "Cazadores Tequila Anejo 750ml",
+          "cantidad": 2,
+          "precio": 40.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "Jose Cuervo Especial Blue Agave 750ml",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Jose Cuervo Tradicional Silver 750ml",
+          "cantidad": 2,
+          "precio": 0.0,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Jose Cuervo Tradicional Reposado 750ml",
+          "cantidad": 1,
+          "precio": 27.99,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Pueblo Viejo Tequila Blanco Pack 750ml",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Zarco Tequila Silver 750ml",
+          "cantidad": 3,
+          "precio": 0.0,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Camarena Tequila Silver 750ml",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Camarena Tequila Reposado 750ml",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "inf"
+        }
+      ]
+    },
+    {
+      "imagen": "0007.jpg",
+      "gt": 35,
+      "pred": 3,
+      "pred_unidades": 30,
+      "pred_unicos": 3,
+      "error_abs": 32,
+      "pct_error": 91.43,
+      "backend": "gemini",
+      "tiempo": 35.66,
+      "productos": [
+        {
+          "nombre": "Stuyvesant Original (dark blue pack)",
+          "cantidad": 15,
+          "precio": 33.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Stuyvesant Blue (light blue pack)",
+          "cantidad": 10,
+          "precio": 33.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Stuyvesant Red (red pack)",
+          "cantidad": 5,
+          "precio": 58.0,
+          "estante": "sup"
+        }
+      ]
+    },
+    {
+      "imagen": "0008.jpg",
+      "gt": 12,
+      "pred": 8,
+      "pred_unidades": 83,
+      "pred_unicos": 8,
+      "error_abs": 4,
+      "pct_error": 33.33,
+      "backend": "gemini",
+      "tiempo": 32.21,
+      "productos": [
+        {
+          "nombre": "Sedgwick's Epigo",
+          "cantidad": 6,
+          "precio": 59.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Sedgwick's Muscadel",
+          "cantidad": 24,
+          "precio": 59.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Botella de vino tinto sin etiqueta",
+          "cantidad": 2,
+          "precio": 114.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Just Old Brown",
+          "cantidad": 20,
+          "precio": 34.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Sedgwick's Old Brown",
+          "cantidad": 23,
+          "precio": 54.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "Zorba Vodka",
+          "cantidad": 2,
+          "precio": 44.99,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Multana Red Muscadel",
+          "cantidad": 4,
+          "precio": 44.99,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Multana White Muscadel",
+          "cantidad": 2,
+          "precio": 44.99,
+          "estante": "inf"
+        }
+      ]
+    },
+    {
+      "imagen": "0009.jpg",
+      "gt": 11,
+      "pred": 6,
+      "pred_unidades": 29,
+      "pred_unicos": 6,
+      "error_abs": 5,
+      "pct_error": 45.45,
+      "backend": "gemini",
+      "tiempo": 31.74,
+      "productos": [
+        {
+          "nombre": "Evan Williams Kentucky Straight Bourbon Whiskey 750ml",
+          "cantidad": 3,
+          "precio": 12.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "Seagram's 7 American Blended Whiskey 750ml",
+          "cantidad": 5,
+          "precio": 19.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "Seagram's VO Canadian Whisky A Blend 750ml",
+          "cantidad": 4,
+          "precio": 16.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "Kessler American Blended Whiskey",
+          "cantidad": 4,
+          "precio": 0.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Juego de dardos en blister negro",
+          "cantidad": 12,
+          "precio": 0.0,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Juego de dardos con plumas de colores en blister",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "inf"
+        }
+      ]
+    },
+    {
+      "imagen": "0010.jpg",
+      "gt": 19,
+      "pred": 20,
+      "pred_unidades": 51,
+      "pred_unicos": 20,
+      "error_abs": 1,
+      "pct_error": 5.26,
+      "backend": "gemini",
+      "tiempo": 21.2,
+      "productos": [
+        {
+          "nombre": "Jameson Irish Whiskey",
+          "cantidad": 9,
+          "precio": 23.25,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Jameson Crested",
+          "cantidad": 2,
+          "precio": 25.69,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Jameson Black Barrel",
+          "cantidad": 2,
+          "precio": 30.69,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Monkey Shoulder Blended Malt Scotch Whisky",
+          "cantidad": 1,
+          "precio": 29.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Aberfeldy 12 Highland Single Malt Scotch Whisky",
+          "cantidad": 2,
+          "precio": 38.95,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Cardhu 18 Year Old Single Malt Scotch Whisky",
+          "cantidad": 1,
+          "precio": 78.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Cardhu 15 Year Old Single Malt Scotch Whisky",
+          "cantidad": 1,
+          "precio": 48.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "The Balvenie DoubleWood 12 Year Old Single Malt Scotch Whisky",
+          "cantidad": 2,
+          "precio": 49.49,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Botella oscura sin etiqueta visible",
+          "cantidad": 2,
+          "precio": 13.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Jameson Caskmates Stout Edition",
+          "cantidad": 6,
+          "precio": 21.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "Jameson Caskmates IPA Edition",
+          "cantidad": 6,
+          "precio": 22.49,
+          "estante": "med"
+        },
+        {
+          "nombre": "The Glenrothes Single Malt",
+          "cantidad": 1,
+          "precio": 38.79,
+          "estante": "med"
+        },
+        {
+          "nombre": "Bushmills Single Malt 10 Year Old",
+          "cantidad": 4,
+          "precio": 33.79,
+          "estante": "med"
+        },
+        {
+          "nombre": "Cardhu Gold Reserve Single Malt Scotch Whisky",
+          "cantidad": 2,
+          "precio": 33.49,
+          "estante": "med"
+        },
+        {
+          "nombre": "Aigialos Speyside Single Malt Scotch Whisky",
+          "cantidad": 1,
+          "precio": 54.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "Rémy Martin VSOP Fine Champagne Cognac",
+          "cantidad": 1,
+          "precio": 42.69,
+          "estante": "med"
+        },
+        {
+          "nombre": "The Glenlivet Founder's Reserve",
+          "cantidad": 3,
+          "precio": 0.0,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Cardhu 12 Year Old Single Malt Scotch Whisky",
+          "cantidad": 2,
+          "precio": 0.0,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Glenfiddich 12 Year Old Single Malt Scotch Whisky",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Courvoisier VSOP Cognac",
+          "cantidad": 2,
+          "precio": 0.0,
+          "estante": "inf"
+        }
+      ]
+    },
+    {
+      "imagen": "0011.jpg",
+      "gt": 15,
+      "pred": 12,
+      "pred_unidades": 57,
+      "pred_unicos": 12,
+      "error_abs": 3,
+      "pct_error": 20.0,
+      "backend": "gemini",
+      "tiempo": 24.2,
+      "productos": [
+        {
+          "nombre": "Ballantine's 12 Years",
+          "cantidad": 1,
+          "precio": 94.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Ballantine's Brasil",
+          "cantidad": 2,
+          "precio": 49.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Ballantine's Passion",
+          "cantidad": 2,
+          "precio": 57.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Ballantine's Hard Fired",
+          "cantidad": 2,
+          "precio": 61.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Passport Scotch Mini",
+          "cantidad": 4,
+          "precio": 19.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Ballantine's Finest Blended Scotch Whisky Mini",
+          "cantidad": 4,
+          "precio": 20.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "Ballantine's Finest Blended Scotch Whisky",
+          "cantidad": 16,
+          "precio": 95.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "Passport Scotch",
+          "cantidad": 7,
+          "precio": 42.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "Johnnie Walker Red Label",
+          "cantidad": 7,
+          "precio": 0.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Ballantine's Finest Blended Scotch Whisky Audiorever Festival",
+          "cantidad": 6,
+          "precio": 49.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "William Peel Blended Scotch Whisky",
+          "cantidad": 3,
+          "precio": 83.99,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Smirnoff Vodka",
+          "cantidad": 3,
+          "precio": 46.99,
+          "estante": "inf"
+        }
+      ]
+    },
+    {
+      "imagen": "0012.jpg",
+      "gt": 27,
+      "pred": 19,
+      "pred_unidades": 30,
+      "pred_unicos": 19,
+      "error_abs": 8,
+      "pct_error": 29.63,
+      "backend": "gemini",
+      "tiempo": 20.18,
+      "productos": [
+        {
+          "nombre": "Smirnoff Zero Sugar Infusions Cucumber & Lime 750ml",
+          "cantidad": 1,
+          "precio": 13.29,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Smirnoff Red, White & Berry 750ml",
+          "cantidad": 1,
+          "precio": 12.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Smirnoff N°21 Vodka 750ml",
+          "cantidad": 4,
+          "precio": 13.29,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Ketel One Botanical Grapefruit & Rose 750ml",
+          "cantidad": 2,
+          "precio": 24.69,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Ketel One Botanical Cucumber & Mint 750ml",
+          "cantidad": 1,
+          "precio": 24.69,
+          "estante": "sup"
+        },
+        {
+          "nombre": "SKYY Vodka Original 750ml (Black Label)",
+          "cantidad": 2,
+          "precio": 0.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "SKYY Vodka Original 750ml (Blue Label)",
+          "cantidad": 2,
+          "precio": 0.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Suntory Haku Vodka 750ml",
+          "cantidad": 1,
+          "precio": 28.49,
+          "estante": "med"
+        },
+        {
+          "nombre": "Svedka Rose Vodka 750ml",
+          "cantidad": 2,
+          "precio": 11.69,
+          "estante": "med"
+        },
+        {
+          "nombre": "Svedka Swedish Vodka 750ml",
+          "cantidad": 1,
+          "precio": 11.69,
+          "estante": "med"
+        },
+        {
+          "nombre": "Svedka Swedish Vodka 1.75L",
+          "cantidad": 1,
+          "precio": 19.59,
+          "estante": "med"
+        },
+        {
+          "nombre": "Absolut Original Vodka 750ml",
+          "cantidad": 1,
+          "precio": 20.59,
+          "estante": "med"
+        },
+        {
+          "nombre": "Absolut Hawaii Vodka 750ml",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Platinum 7X Extra Smooth Vodka 750ml",
+          "cantidad": 2,
+          "precio": 9.29,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Platinum 7X Extra Smooth Vodka 1.75L",
+          "cantidad": 2,
+          "precio": 17.49,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Ciroc Vodka Original 750ml",
+          "cantidad": 2,
+          "precio": 28.49,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Ciroc Peach Vodka 750ml",
+          "cantidad": 2,
+          "precio": 28.49,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Ciroc Apple Vodka 750ml",
+          "cantidad": 1,
+          "precio": 28.49,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Hawaiian Vodka 750ml",
+          "cantidad": 1,
+          "precio": 28.99,
+          "estante": "inf"
+        }
+      ]
+    },
+    {
+      "imagen": "0013.jpg",
+      "gt": 79,
+      "pred": 6,
+      "pred_unidades": 7,
+      "pred_unicos": 6,
+      "error_abs": 73,
+      "pct_error": 92.41,
+      "backend": "gemini",
+      "tiempo": 36.16,
+      "productos": [
+        {
+          "nombre": "Roca Patrón Reposado Tequila",
+          "cantidad": 1,
+          "precio": 74.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Roca Patrón Silver Tequila",
+          "cantidad": 1,
+          "precio": 69.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Roca Patrón Añejo Tequila",
+          "cantidad": 1,
+          "precio": 79.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Botella de licor pequeña, color ámbar, sin etiqueta legible",
+          "cantidad": 2,
+          "precio": 46.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Belvedere Vodka",
+          "cantidad": 1,
+          "precio": 24.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Grey Goose Vodka",
+          "cantidad": 1,
+          "precio": 31.99,
+          "estante": "sup"
+        }
+      ]
+    },
+    {
+      "imagen": "0014.jpg",
+      "gt": 22,
+      "pred": 20,
+      "pred_unidades": 73,
+      "pred_unicos": 20,
+      "error_abs": 2,
+      "pct_error": 9.09,
+      "backend": "gemini",
+      "tiempo": 27.74,
+      "productos": [
+        {
+          "nombre": "FORT WILLIAM Blended Scotch Whisky",
+          "cantidad": 3,
+          "precio": 0.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "GREAT BARREL Blended Scotch Whisky 3 Years Old",
+          "cantidad": 9,
+          "precio": 29.98,
+          "estante": "sup"
+        },
+        {
+          "nombre": "RIVER QUEEN Blended Scotch Whisky",
+          "cantidad": 3,
+          "precio": 33.98,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Smuggler Blended Scotch Whisky (Botella alta)",
+          "cantidad": 10,
+          "precio": 38.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "YACHT CLUB Blended Scotch Whisky",
+          "cantidad": 3,
+          "precio": 41.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Glen Scotia Single Malt Scotch Whisky (Botella alta)",
+          "cantidad": 2,
+          "precio": 0.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Grant's Blended Scotch Whisky",
+          "cantidad": 3,
+          "precio": 0.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "MAC BRIDE'S Blended Scotch Whisky (Botella alta)",
+          "cantidad": 8,
+          "precio": 36.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Smuggler Blended Scotch Whisky (Botella baja)",
+          "cantidad": 3,
+          "precio": 38.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Black & White Blended Scotch Whisky",
+          "cantidad": 4,
+          "precio": 41.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Glen Scotia Single Malt Scotch Whisky (Botella baja)",
+          "cantidad": 2,
+          "precio": 0.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "PASSPORT Scotch Whisky",
+          "cantidad": 1,
+          "precio": 39.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "CHARLEY'S Blended Scotch Whisky (Botella baja)",
+          "cantidad": 3,
+          "precio": 31.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "MAC BRIDE'S Blended Scotch Whisky (Botella baja)",
+          "cantidad": 5,
+          "precio": 36.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "NESTVILLE Cherry",
+          "cantidad": 6,
+          "precio": 39.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "BELL'S Blended Scotch Whisky",
+          "cantidad": 1,
+          "precio": 35.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Johnnie Walker Red Label Blended Scotch Whisky",
+          "cantidad": 2,
+          "precio": 0.0,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Bote plástico negro sin etiqueta",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "inf"
+        },
+        {
+          "nombre": "CHARLEY'S Blended Scotch Whisky (Botella alta)",
+          "cantidad": 3,
+          "precio": 31.0,
+          "estante": "inf"
+        },
+        {
+          "nombre": "NESTVILLE Original",
+          "cantidad": 1,
+          "precio": 37.0,
+          "estante": "inf"
+        }
+      ]
+    },
+    {
+      "imagen": "0015.jpg",
+      "gt": 24,
+      "pred": 24,
+      "pred_unidades": 54,
+      "pred_unicos": 24,
+      "error_abs": 0,
+      "pct_error": 0.0,
+      "backend": "gemini",
+      "tiempo": 24.14,
+      "productos": [
+        {
+          "nombre": "MONTAGE MUSCADEL",
+          "cantidad": 2,
+          "precio": 69.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "MWS MONTAGE MUSCADEL",
+          "cantidad": 2,
+          "precio": 69.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "CAPE HOPE MUSCADEL",
+          "cantidad": 3,
+          "precio": 109.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "ZORBA",
+          "cantidad": 3,
+          "precio": 54.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "OLD BUCK DRY GIN",
+          "cantidad": 3,
+          "precio": 129.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "GORDON'S LONDON DRY GIN",
+          "cantidad": 3,
+          "precio": 164.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "PRINCE RIVER CELLARS MANEPOOT",
+          "cantidad": 2,
+          "precio": 59.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "PRINCE RIVER CELLARS JEREPIPO",
+          "cantidad": 4,
+          "precio": 69.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "PRINCE RIVER CELLARS WHITE MUSCADEL",
+          "cantidad": 2,
+          "precio": 69.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "PRINCE RIVER CELLARS WHITE JEREPIPO",
+          "cantidad": 2,
+          "precio": 59.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "DELGADO SUPREMO",
+          "cantidad": 2,
+          "precio": 74.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "ALASKA PEPPERMINT",
+          "cantidad": 1,
+          "precio": 54.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "MULTANA WHITE MUSCADEL",
+          "cantidad": 1,
+          "precio": 44.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "MULTANA RED MUSCADEL",
+          "cantidad": 2,
+          "precio": 44.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "HENKES DRY GIN",
+          "cantidad": 2,
+          "precio": 149.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "SEAGRAM'S EXTRA DRY GIN",
+          "cantidad": 3,
+          "precio": 169.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "ETIQUETTE DRY GIN",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "PRINCE RIVER CELLARS CAPE RUBY",
+          "cantidad": 2,
+          "precio": 59.99,
+          "estante": "inf"
+        },
+        {
+          "nombre": "PRINCE RIVER CELLARS MUSCADEL",
+          "cantidad": 2,
+          "precio": 59.99,
+          "estante": "inf"
+        },
+        {
+          "nombre": "COPPERBAND ORIGINAL RHUMBA",
+          "cantidad": 2,
+          "precio": 59.99,
+          "estante": "inf"
+        },
+        {
+          "nombre": "MOKADOR COFFEE",
+          "cantidad": 2,
+          "precio": 54.99,
+          "estante": "inf"
+        },
+        {
+          "nombre": "CLUBMAN MINT PUNCH",
+          "cantidad": 1,
+          "precio": 54.99,
+          "estante": "inf"
+        },
+        {
+          "nombre": "VIN COCO COCONUT",
+          "cantidad": 3,
+          "precio": 59.99,
+          "estante": "inf"
+        },
+        {
+          "nombre": "MUSGRAVE CRAFTED GIN 6x50ml",
+          "cantidad": 4,
+          "precio": 349.99,
+          "estante": "inf"
+        }
+      ]
+    },
+    {
+      "imagen": "0016.jpg",
+      "gt": 11,
+      "pred": 24,
+      "pred_unidades": 35,
+      "pred_unicos": 24,
+      "error_abs": 13,
+      "pct_error": 118.18,
+      "backend": "gemini",
+      "tiempo": 19.71,
+      "productos": [
+        {
+          "nombre": "ELIT Billions Edition",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Don Julio 1942",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Tullamore Dew Phoenix Limited Edition",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Bushmills 1608 400th Anniversary Edition",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Hennessy XO Extra Old Cognac",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Remy Martin XO Extra Old Cognac",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Buchanan's Deluxe",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Chivas Regal 12 Blended Scotch Whisky",
+          "cantidad": 1,
+          "precio": 18.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "Dewar's White Label Blended Scotch Whisky",
+          "cantidad": 2,
+          "precio": 10.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "Buchanan's Deluxe Blended Scotch Whisky",
+          "cantidad": 2,
+          "precio": 19.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "Jameson Irish Whiskey",
+          "cantidad": 2,
+          "precio": 16.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "Jägermeister Herbal Liqueur",
+          "cantidad": 2,
+          "precio": 15.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "Bote de licor verde sin etiqueta",
+          "cantidad": 1,
+          "precio": 8.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "1800 Reposado Tequila",
+          "cantidad": 2,
+          "precio": 16.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "Hiram Walker 90 Proof Peppermint Flavored Schnapps",
+          "cantidad": 2,
+          "precio": 0.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Hiram Walker Peppermint Flavored Schnapps",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "De Kuyper Peppermint Schnapps (Pink Label)",
+          "cantidad": 2,
+          "precio": 0.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "De Kuyper Peppermint Schnapps (Red/White Label)",
+          "cantidad": 2,
+          "precio": 0.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Bacardi Superior Rum",
+          "cantidad": 2,
+          "precio": 0.0,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Bacardi White Label Rum",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Parrot Bay Rum",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Captain Morgan Original Spiced Rum",
+          "cantidad": 2,
+          "precio": 0.0,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Sailor Jerry Spiced Rum",
+          "cantidad": 2,
+          "precio": 0.0,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Everclear Grain Alcohol",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "inf"
+        }
+      ]
+    },
+    {
+      "imagen": "0017.jpg",
+      "gt": 22,
+      "pred": 17,
+      "pred_unidades": 23,
+      "pred_unicos": 17,
+      "error_abs": 5,
+      "pct_error": 22.73,
+      "backend": "gemini",
+      "tiempo": 17.34,
+      "productos": [
+        {
+          "nombre": "Evan Williams Kentucky Straight Bourbon Whiskey 750 ML",
+          "cantidad": 1,
+          "precio": 15.69,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Wild Turkey 101 Bourbon Whiskey 200 ML",
+          "cantidad": 2,
+          "precio": 15.29,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Jim Beam Devil's Cut 375 ML",
+          "cantidad": 1,
+          "precio": 11.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Jim Beam Apple 375 ML",
+          "cantidad": 1,
+          "precio": 9.59,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Jim Beam Kentucky Straight Bourbon Whiskey 200 ML",
+          "cantidad": 2,
+          "precio": 8.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Jim Beam Fire 375 ML",
+          "cantidad": 1,
+          "precio": 8.99,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Sailor Jerry Spiced Rum 375 ML",
+          "cantidad": 1,
+          "precio": 10.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "The Kraken Black Spiced Rum 375 ML",
+          "cantidad": 1,
+          "precio": 13.29,
+          "estante": "med"
+        },
+        {
+          "nombre": "Canadian Mist Whisky 200 ML",
+          "cantidad": 2,
+          "precio": 6.39,
+          "estante": "med"
+        },
+        {
+          "nombre": "Jim Beam Vanilla 375 ML",
+          "cantidad": 1,
+          "precio": 9.29,
+          "estante": "med"
+        },
+        {
+          "nombre": "After Shock Red 375 ML",
+          "cantidad": 1,
+          "precio": 10.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "Kahlua Coffee Liqueur 200 ML",
+          "cantidad": 2,
+          "precio": 14.99,
+          "estante": "med"
+        },
+        {
+          "nombre": "Dean Walker Original Peach Brandy 375 ML",
+          "cantidad": 1,
+          "precio": 12.49,
+          "estante": "inf"
+        },
+        {
+          "nombre": "De Kuyper Hot Damn! Cinnamon Schnapps 375 ML",
+          "cantidad": 2,
+          "precio": 5.59,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Yukon Jack Original 200 ML",
+          "cantidad": 2,
+          "precio": 9.99,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Canadian Club 1858 Whisky 375 ML",
+          "cantidad": 1,
+          "precio": 5.99,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Jose Cuervo Especial Tequila 375 ML",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "inf"
+        }
+      ]
+    },
+    {
+      "imagen": "0018.jpg",
+      "gt": 33,
+      "pred": 39,
+      "pred_unidades": 55,
+      "pred_unicos": 39,
+      "error_abs": 6,
+      "pct_error": 18.18,
+      "backend": "gemini",
+      "tiempo": 26.36,
+      "productos": [
+        {
+          "nombre": "Jose Cuervo Tradicional Tequila",
+          "cantidad": 2,
+          "precio": 269.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Sierra Tequila Reposado",
+          "cantidad": 1,
+          "precio": 249.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Sierra Tequila Silver",
+          "cantidad": 1,
+          "precio": 249.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Van Der Hum Liqueur",
+          "cantidad": 1,
+          "precio": 149.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Kahlua Original Liqueur",
+          "cantidad": 1,
+          "precio": 249.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Kahlua Original Liqueur Small",
+          "cantidad": 1,
+          "precio": 124.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Frangelico Liqueur",
+          "cantidad": 1,
+          "precio": 239.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Frangelico Liqueur Small",
+          "cantidad": 1,
+          "precio": 124.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Zappa Liqueur Red",
+          "cantidad": 4,
+          "precio": 184.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Zappa Liqueur Black",
+          "cantidad": 1,
+          "precio": 184.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Bote oscuro con etiqueta dorada ilegible",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Olmeca Tequila",
+          "cantidad": 1,
+          "precio": 229.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Olmeca Tequila Dark",
+          "cantidad": 1,
+          "precio": 219.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Sierra Liqueur Brown",
+          "cantidad": 1,
+          "precio": 249.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Sierra Liqueur Black",
+          "cantidad": 1,
+          "precio": 224.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Carlo Liqueur Late Night Vodka Infusion",
+          "cantidad": 2,
+          "precio": 219.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Carlo Liqueur Chocolate Infusion",
+          "cantidad": 1,
+          "precio": 219.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Carlo Liqueur Caramel Infusion",
+          "cantidad": 2,
+          "precio": 219.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Zappa Liqueur Red Small",
+          "cantidad": 2,
+          "precio": 199.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Ponchos Tequila",
+          "cantidad": 1,
+          "precio": 239.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Flamin' Cockerel Liqueur",
+          "cantidad": 1,
+          "precio": 144.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Bote de Gin con etiqueta de fruta roja ilegible",
+          "cantidad": 1,
+          "precio": 159.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Forbidden Fruit Liqueur Honey",
+          "cantidad": 1,
+          "precio": 159.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Forbidden Fruit Liqueur Passion Fruit",
+          "cantidad": 1,
+          "precio": 159.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Voerdoef Liqueur Passion Fruit",
+          "cantidad": 2,
+          "precio": 159.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Zoer Se Moer Liqueur Passion Fruit",
+          "cantidad": 2,
+          "precio": 162.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Bote azul con etiqueta ilegible",
+          "cantidad": 1,
+          "precio": 104.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "PO10 Spirit Cooler",
+          "cantidad": 3,
+          "precio": 159.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Cactus Jack Tequila",
+          "cantidad": 2,
+          "precio": 244.0,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Cactus Jack Tequila Gold",
+          "cantidad": 1,
+          "precio": 244.0,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Smirnoff Infusions Red",
+          "cantidad": 1,
+          "precio": 139.0,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Smirnoff Infusions Blue",
+          "cantidad": 1,
+          "precio": 139.0,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Rang Liqueur Green",
+          "cantidad": 2,
+          "precio": 124.0,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Rang Liqueur Blue",
+          "cantidad": 1,
+          "precio": 124.0,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Rang Liqueur Brown",
+          "cantidad": 1,
+          "precio": 124.0,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Rang Liqueur Mango",
+          "cantidad": 1,
+          "precio": 141.0,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Romeo & Cherry Liqueur",
+          "cantidad": 2,
+          "precio": 119.0,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Mambas Liqueur Blue",
+          "cantidad": 2,
+          "precio": 119.0,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Mambas Liqueur Green",
+          "cantidad": 2,
+          "precio": 99.0,
+          "estante": "inf"
+        }
+      ]
+    },
+    {
+      "imagen": "0019.jpg",
+      "gt": 25,
+      "pred": 25,
+      "pred_unidades": 43,
+      "pred_unicos": 25,
+      "error_abs": 0,
+      "pct_error": 0.0,
+      "backend": "gemini",
+      "tiempo": 21.5,
+      "productos": [
+        {
+          "nombre": "Absolut Vodka Blue",
+          "cantidad": 1,
+          "precio": 249.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Absolut Grapefruit",
+          "cantidad": 1,
+          "precio": 257.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Absolut Mandrin",
+          "cantidad": 1,
+          "precio": 249.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Absolut Citron",
+          "cantidad": 1,
+          "precio": 249.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Absolut Vanilia",
+          "cantidad": 1,
+          "precio": 249.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Absolut Cherrys",
+          "cantidad": 2,
+          "precio": 256.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Absolut Kurant",
+          "cantidad": 2,
+          "precio": 249.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Absolut 100",
+          "cantidad": 1,
+          "precio": 309.0,
+          "estante": "sup"
+        },
+        {
+          "nombre": "Deep South Ruby Gin",
+          "cantidad": 1,
+          "precio": 389.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Deep South Cape Dry Gin",
+          "cantidad": 2,
+          "precio": 389.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Victoria Blue Gin",
+          "cantidad": 1,
+          "precio": 359.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Victoria Lemon Gin",
+          "cantidad": 1,
+          "precio": 359.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Victoria Pink Gin",
+          "cantidad": 1,
+          "precio": 359.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Bombay Sapphire Gin",
+          "cantidad": 2,
+          "precio": 312.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Whitley Neill London Dry Gin",
+          "cantidad": 1,
+          "precio": 214.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Beefeater London Dry Gin",
+          "cantidad": 3,
+          "precio": 239.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Gordon's London Dry Gin",
+          "cantidad": 5,
+          "precio": 234.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Bombay Dry Gin",
+          "cantidad": 1,
+          "precio": 196.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Greenall's Wild Berry Gin",
+          "cantidad": 2,
+          "precio": 189.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Stretton's London Dry Gin",
+          "cantidad": 2,
+          "precio": 181.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Stretton's Triple Berry Gin",
+          "cantidad": 2,
+          "precio": 171.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Russian Bear Vodka",
+          "cantidad": 1,
+          "precio": 0.0,
+          "estante": "med"
+        },
+        {
+          "nombre": "Greenall's London Dry Gin",
+          "cantidad": 3,
+          "precio": 169.0,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Belgravia Gin",
+          "cantidad": 3,
+          "precio": 138.0,
+          "estante": "inf"
+        },
+        {
+          "nombre": "Old Buck Gin",
+          "cantidad": 2,
+          "precio": 129.0,
+          "estante": "inf"
+        }
+      ]
+    }
+  ]
+}

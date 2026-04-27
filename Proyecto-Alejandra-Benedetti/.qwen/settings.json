@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(c:\\Program Files\\Git/**)",
+      "Bash(python *)",
+      "Bash(start *)",
+      "Bash(pip install *)",
+      "Bash(del *)",
+      "Bash(taskkill *)",
+      "Bash(timeout *)",
+      "Bash(.venv\\scripts\\python.exe *)",
+      "Bash(curl *)",
+      "Bash(get-content *)",
+      "Bash(write-host *)",
+      "Bash(get-process *)",
+      "Bash(where-object *)",
+      "Bash(stop-process *)",
+      "Bash(start-sleep *)",
+      "Bash(\"c:\\users\\aaron\\downloads\\proyecto-alejandra-benedetti\\proyecto-alejandra-benedetti\\.venv\\scripts\\pip.exe\" *)",
+      "Bash(\"c:\\users\\aaron\\downloads\\proyecto-alejandra-benedetti\\.venv\\scripts\\pip.exe\" *)",
+      "Bash(\"c:\\users\\aaron\\downloads\\proyecto-alejandra-benedetti\\.venv\\scripts\\python.exe\" *)",
+      "Bash(..\\.venv\\scripts\\python.exe *)",
+      "Bash(powershell *)",
+      "Bash(dir *)",
+      "Bash(tasklist)",
+      "Bash(rmdir *)",
+      "Bash(copy *)",
+      "Bash(type *)",
+      "Bash(.venv\\scripts\\pip *)",
+      "Bash(echo.)"
+    ]
+  },
+  "$version": 3
+}

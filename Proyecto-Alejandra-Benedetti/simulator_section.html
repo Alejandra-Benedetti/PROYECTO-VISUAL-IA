@@ -1,0 +1,94 @@
+        <!-- ═══════════════════════════════════════════════════════════ -->
+        <!-- SIMULADOR AVANZADO – VISITA PDV (ROL: LÍDER) -->
+        <!-- ═══════════════════════════════════════════════════════════ -->
+        <section id="sec-simulador" class="section-content">
+            <div class="mb-6">
+                <h2 class="text-3xl font-bold text-slate-800 mb-2">
+                    <i class="fas fa-gamepad text-primary mr-2"></i>Simulador de Visita PDV
+                </h2>
+                <p class="text-slate-600">📍 Homecenter | 🧴 Pattex, Sista, Loctite, Tangit | 🎯 Rol: Líder del Canal Consumo</p>
+            </div>
+
+            <!-- VIDEO PROMO -->
+            <div id="sim-video-promo" class="bg-white rounded-2xl shadow-lg overflow-hidden mb-6 border border-slate-200">
+                <div class="relative bg-gradient-to-r from-blue-100 via-purple-50 to-indigo-100 flex items-center" style="min-height:180px">
+                    <div class="relative z-10 p-8 text-center w-full">
+                        <div class="text-5xl mb-3">🏬</div>
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">Simulador de Visita a Punto de Venta</h3>
+                        <p class="text-slate-600 max-w-lg mx-auto mb-4">Demuestra tus habilidades como Líder del Canal Consumo. Recorre 7 etapas + 2 eventos aleatorios en una visita realista a Homecenter.</p>
+                        <button onclick="simStartGame()" class="bg-primary hover:bg-blue-800 text-white font-bold py-3 px-8 rounded-xl transition-all text-lg shadow-lg hover:shadow-xl">
+                            <i class="fas fa-play mr-2"></i>Iniciar Simulación
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- GAME HUD -->
+            <div id="sim-hud" class="hidden bg-white rounded-2xl shadow-lg p-4 mb-6 border border-slate-200">
+                <div class="flex items-center justify-between flex-wrap gap-3">
+                    <div class="flex items-center gap-2"><span class="text-2xl">👔</span><div><div class="text-xs text-slate-500">Reputación PDV</div><div id="sim-rep" class="text-lg font-bold text-slate-800">50</div></div></div>
+                    <div class="flex items-center gap-2"><span class="text-2xl">💰</span><div><div class="text-xs text-slate-500">Impacto Comercial</div><div id="sim-impact" class="text-lg font-bold text-slate-800">50</div></div></div>
+                    <div class="flex items-center gap-2"><span class="text-2xl">📊</span><div><div class="text-xs text-slate-500">Cumplimiento</div><div id="sim-compliance" class="text-lg font-bold text-slate-800">0%</div></div></div>
+                    <div class="flex items-center gap-2"><span class="text-2xl">🧠</span><div><div class="text-xs text-slate-500">Control Visita</div><div id="sim-control" class="text-lg font-bold text-slate-800">50</div></div></div>
+                    <div class="flex items-center gap-2"><span class="text-2xl">🎯</span><div><div class="text-xs text-slate-500">Puntaje</div><div id="sim-score" class="text-lg font-bold text-primary">0</div></div></div>
+                </div>
+                <div class="mt-3 bg-slate-200 rounded-full h-2.5"><div id="sim-progress-bar" class="bg-primary h-2.5 rounded-full transition-all duration-500" style="width:0%"></div></div>
+                <div class="flex justify-between mt-1"><span id="sim-stage-label" class="text-xs text-slate-500">Etapa 1 de 9</span><span id="sim-attempt-label" class="text-xs text-slate-500">Intento #1</span></div>
+            </div>
+
+            <!-- GAME AREA -->
+            <div id="sim-game-area" class="hidden bg-white rounded-2xl shadow-lg border border-slate-200 overflow-hidden">
+                <div id="sim-stage-header" class="bg-gradient-to-r from-blue-50 via-purple-50 to-indigo-50 p-6 border-b border-slate-200">
+                    <div class="flex items-center gap-3 mb-2">
+                        <span id="sim-stage-icon" class="text-3xl">🎯</span>
+                        <h3 id="sim-stage-title" class="text-xl font-bold text-slate-800">Etapa 1: Bienvenida</h3>
+                    </div>
+                    <p id="sim-stage-desc" class="text-sm text-slate-600"></p>
+                </div>
+                <div id="sim-options" class="p-6 space-y-4"></div>
+            </div>
+
+            <!-- FEEDBACK -->
+            <div id="sim-feedback" class="hidden bg-white rounded-2xl shadow-lg border-2 p-6 mb-6 text-center">
+                <div id="sim-feedback-icon" class="text-5xl mb-3"></div>
+                <h3 id="sim-feedback-title" class="text-xl font-bold mb-2"></h3>
+                <p id="sim-feedback-text" class="text-slate-600 mb-3"></p>
+                <div id="sim-feedback-effects" class="flex flex-wrap justify-center gap-2 mb-4"></div>
+                <button onclick="simNextStage()" class="bg-primary text-white px-6 py-2 rounded-lg font-semibold hover:bg-blue-800 transition-colors">Siguiente Etapa <i class="fas fa-arrow-right ml-2"></i></button>
+            </div>
+
+            <!-- CONTROLS -->
+            <div id="sim-controls" class="hidden flex flex-wrap justify-center gap-3 mt-6">
+                <button onclick="simPause()" class="bg-amber-500 text-white px-5 py-2 rounded-lg font-semibold hover:bg-amber-600 transition-colors"><i class="fas fa-pause mr-1"></i>Pausa</button>
+                <button onclick="simRestart()" class="bg-slate-600 text-white px-5 py-2 rounded-lg font-semibold hover:bg-slate-700 transition-colors"><i class="fas fa-redo mr-1"></i>Reintentar</button>
+                <button onclick="simBackToMenu()" class="bg-slate-400 text-white px-5 py-2 rounded-lg font-semibold hover:bg-slate-500 transition-colors"><i class="fas fa-home mr-1"></i>Menú</button>
+            </div>
+
+            <!-- RESULTS -->
+            <div id="sim-results-screen" class="hidden space-y-6">
+                <div class="bg-white rounded-2xl shadow-lg p-8 text-center border border-slate-200">
+                    <div class="inline-flex items-center justify-center w-32 h-32 rounded-full border-4 mb-4" id="sim-result-circle">
+                        <div><div id="sim-final-score" class="text-4xl font-bold">0</div><div class="text-sm text-slate-500">Puntaje Final</div></div>
+                    </div>
+                    <h3 id="sim-result-title" class="text-2xl font-bold mb-2"></h3>
+                    <p id="sim-result-subtitle" class="text-slate-600"></p>
+                </div>
+                <div class="bg-white rounded-2xl shadow-lg p-6 border border-slate-200">
+                    <h4 class="font-bold text-slate-800 mb-4"><i class="fas fa-chart-bar mr-2 text-primary"></i>Estadísticas de la Visita</h4>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                        <div class="bg-blue-50 rounded-xl p-4 text-center"><span class="text-3xl">👔</span><div class="text-xs text-slate-500 mt-1">Reputación PDV</div><div id="sim-final-rep" class="text-xl font-bold text-blue-700">0</div></div>
+                        <div class="bg-green-50 rounded-xl p-4 text-center"><span class="text-3xl">💰</span><div class="text-xs text-slate-500 mt-1">Impacto Comercial</div><div id="sim-final-impact" class="text-xl font-bold text-green-700">0</div></div>
+                        <div class="bg-purple-50 rounded-xl p-4 text-center"><span class="text-3xl">📊</span><div class="text-xs text-slate-500 mt-1">Cumplimiento</div><div id="sim-final-compliance" class="text-xl font-bold text-purple-700">0%</div></div>
+                        <div class="bg-amber-50 rounded-xl p-4 text-center"><span class="text-3xl">🧠</span><div class="text-xs text-slate-500 mt-1">Control Visita</div><div id="sim-final-control" class="text-xl font-bold text-amber-700">0</div></div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-lg p-6 border border-slate-200">
+                    <h4 class="font-bold text-slate-800 mb-4"><i class="fas fa-list-check mr-2 text-primary"></i>Detalle por Etapa</h4>
+                    <div id="sim-breakdown" class="space-y-2"></div>
+                </div>
+                <div class="flex justify-center gap-3">
+                    <button onclick="simRestart()" class="bg-primary text-white px-8 py-3 rounded-xl font-semibold hover:bg-blue-800 transition-colors"><i class="fas fa-redo mr-2"></i>Reintentar</button>
+                    <button onclick="simBackToMenu()" class="bg-slate-600 text-white px-8 py-3 rounded-xl font-semibold hover:bg-slate-700 transition-colors"><i class="fas fa-home mr-2"></i>Volver al Menú</button>
+                </div>
+            </div>
+        </section>

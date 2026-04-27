@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python scanner_modelos.py)",
+      "Bash(python -c \"from flask import Flask; print\\('Flask OK'\\)\")",
+      "Bash(npm --version)"
+    ]
+  }
+}
